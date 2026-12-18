@@ -14,3 +14,14 @@ Public directory summary data and methodology documentation are made available f
 
 ## Official Verification
 All official social profiles linked in our `Organization` `sameAs` schema belong to Practical Business AI, LLC (`social@aischoice.com`).
+
+## Official Channels
+
+- **Consumer Directory:** https://aischoice.com/
+- **Business Insights:** https://business.aischoice.com/
+- **Bluesky:** https://bsky.app/profile/aischoice.com
+- **YouTube:** https://www.youtube.com/@aischoicecom
+- **Facebook:** https://www.facebook.com/aischoicecom
+- **Reddit Profile:** https://www.reddit.com/user/aischoice
+- **Reddit Community:** https://www.reddit.com/r/aischoice
+- **Contact:** social@aischoice.com
