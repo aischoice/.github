@@ -25,3 +25,4 @@ All official social profiles linked in our `Organization` `sameAs` schema belong
 - **Reddit Profile:** https://www.reddit.com/user/aischoice
 - **Reddit Community:** https://www.reddit.com/r/aischoice
 - **Contact:** social@aischoice.com
+- **Nextdoor Business:** https://nextdoor.com/page/ais-choice-monroe-la/
